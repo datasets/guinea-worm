@@ -2,7 +2,8 @@
     python3 scripts/build.py        (standard library only)
 
 guinea-worm-cases.csv keeps the countries that reported at least one case in any year, one row per
-country and year in the source (a 0 is a reported zero). world.csv is the world total per year and the
+country and year in the source (the source records 0 both for reported zeros and for years with
+no report). world.csv is the world total per year and the
 sum of the country rows, and the number of countries reporting cases. The world total is the source's;
 before 1989 it is higher than the sum of countries because some early country figures are missing.
 Countries with no case in any year are left out. Stops if the header changes, the world total differs

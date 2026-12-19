@@ -1,7 +1,7 @@
 {
   "name": "guinea-worm",
   "title": "Guinea worm disease: reported cases by country since 1980",
-  "description": "Reported cases of Guinea worm disease fell from about 890,000 in 1989 to 10 in 2025, in Chad, Ethiopia and South Sudan. The campaign aims to make it the second human disease eradicated, after smallpox. Reported human cases of dracunculiasis each year for the 22 countries that have reported any since 1980, and the world total, from WHO's global surveillance summaries.",
+  "description": "Reported cases of Guinea worm disease fell from about 890,000 in 1989 to 10 in 2025 (provisional), in Chad, Ethiopia and South Sudan. The campaign aims to make it the second human disease eradicated, after smallpox. Reported human cases of dracunculiasis each year for the 22 countries that have reported any since 1980, and the world total, from WHO's global surveillance summaries.",
   "keywords": [
     "guinea worm cases",
     "guinea worm eradication",
@@ -120,7 +120,7 @@
           {
             "name": "cases",
             "type": "integer",
-            "description": "Reported human cases; 0 is a reported zero. Years without a figure are absent.",
+            "description": "Reported human cases. The source records 0 both for reported zeros and for years with no report (e.g. South Sudan before 2006), so treat early zeros as no figure.",
             "constraints": {
               "minimum": 0
             }
