@@ -149,12 +149,8 @@
         ],
         "mark": {
           "type": "line",
-          "color": "#b91c1c",
-          "strokeWidth": 2.5,
-          "point": {
-            "size": 18,
-            "color": "#b91c1c"
-          }
+          "color": "#111827",
+          "strokeWidth": 1.5
         },
         "encoding": {
           "x": {
