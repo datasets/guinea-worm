@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "guinea-worm-cases.csv",
+      "url": "https://ourworldindata.org/grapher/number-of-reported-guinea-worm-dracunculiasis-cases.csv?v=1&csvType=full&useColumnShortNames=true",
+      "bytes": 128747,
+      "sha256": "ce017352fbc1d0152aa9644167e6ae869e337bf3ae1859f7a8fbd78fbdd217ef"
+    },
+    {
+      "name": "guinea-worm-cases.metadata.json",
+      "url": "https://ourworldindata.org/grapher/number-of-reported-guinea-worm-dracunculiasis-cases.metadata.json?v=1&csvType=full&useColumnShortNames=true",
+      "bytes": 3614,
+      "sha256": "7d18e1bacd111233b943e102b0d67a211f5054c7e2c3c2479b746a12a4f78d7b"
+    }
+  ]
+}

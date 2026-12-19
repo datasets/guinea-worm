@@ -1,0 +1,194 @@
+{
+  "name": "guinea-worm",
+  "title": "Guinea worm disease: reported cases by country since 1980",
+  "description": "Reported cases of Guinea worm disease fell from about 890,000 in 1989 to 10 in 2025, in Chad, Ethiopia and South Sudan. The campaign aims to make it the second human disease eradicated, after smallpox. Reported human cases of dracunculiasis each year for the 22 countries that have reported any since 1980, and the world total, from WHO's global surveillance summaries.",
+  "keywords": [
+    "guinea worm cases",
+    "guinea worm eradication",
+    "dracunculiasis cases by country",
+    "guinea worm disease data",
+    "disease eradication",
+    "carter center guinea worm"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0: Our World in Data's compilation; the underlying figures are WHO's (WHO data terms: use with attribution, not for commercial promotion). Credit: World Health Organization, Dracunculiasis eradication: global surveillance summaries, via Our World in Data.",
+      "path": "https://ourworldindata.org/grapher/number-of-reported-guinea-worm-dracunculiasis-cases"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization (2026), Dracunculiasis eradication: global surveillance summary 2025 and earlier summaries (Weekly Epidemiological Record), with major processing by Our World in Data: 'Reported cases of guinea worm disease in humans - WHO'",
+      "path": "https://ourworldindata.org/grapher/number-of-reported-guinea-worm-dracunculiasis-cases"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 500,
+    "gate": {
+      "minRows": 1000,
+      "key": [
+        "country_code",
+        "year"
+      ],
+      "maxKeyLoss": 0,
+      "resources": {
+        "data/world.csv": {
+          "minRows": 46,
+          "key": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/world.csv",
+      "name": "world",
+      "title": "Reported Guinea worm cases worldwide per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Reported human cases worldwide (WHO's total).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sum_of_countries",
+            "type": "integer",
+            "description": "Sum of the country rows; lower than cases before 1989, when some country figures are missing.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "countries_with_cases",
+            "type": "integer",
+            "description": "Countries reporting at least one case.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/guinea-worm-cases.csv",
+      "name": "guinea-worm-cases",
+      "title": "Reported Guinea worm cases by country and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Reported human cases; 0 is a reported zero. Years without a figure are absent.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-cases",
+      "title": "Guinea worm cases fell from about 890,000 in 1989 to 10 in 2025",
+      "description": "Reported human cases of Guinea worm disease worldwide per year, log scale (each gridline is ten times the one below). Totals before the late 1980s are low because few countries searched for cases.",
+      "resources": [
+        "world"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.cases)",
+            "as": "n"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "color": "#b91c1c",
+          "strokeWidth": 2.5,
+          "point": {
+            "size": 18,
+            "color": "#b91c1c"
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d"
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "title": "Reported cases (log scale)",
+            "scale": {
+              "type": "log"
+            },
+            "axis": {
+              "format": ","
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "n",
+              "title": "Reported cases",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
