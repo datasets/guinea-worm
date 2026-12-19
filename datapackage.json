@@ -133,7 +133,7 @@
     {
       "name": "world-cases",
       "title": "Guinea worm cases fell from about 890,000 in 1989 to 10 in 2025",
-      "description": "Reported human cases of Guinea worm disease worldwide per year, log scale (each gridline is ten times the one below). Totals before the late 1980s are low because few countries searched for cases.",
+      "description": "Reported human cases of Guinea worm disease worldwide per year, on a log scale (10 to 100 is the same height as 100,000 to 1,000,000). Totals before the late 1980s are low because few countries searched for cases.",
       "resources": [
         "world"
       ],
