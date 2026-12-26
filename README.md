@@ -21,7 +21,7 @@ One row per country and year, 1980-2025 (1,012 rows): `country_code`, `country`,
 
 - **Early totals undercount.** WHO estimates about 3.5 million cases a year in the mid-1980s, in 20 countries. Few countries then searched village by village, so the reported totals for 1980-1986 are far below that; the jump to 760,000 in 1988 and 892,000 in 1989 reflects searching, not a surge in disease. Before 1989 the world total is also higher than the sum of countries, because some early country figures are missing.
 - **2025 is provisional.** The 2025 figures come from the Carter Center and are confirmed at the programme's annual meeting in April.
-- **Human cases only.** Guinea worm infections in animals, mostly dogs in Chad, are reported separately and are not in this dataset.
+- **Human cases only.** Guinea worm infections in animals, mostly dogs in Cameroon and Chad, are reported separately and are not in this dataset.
 
 ## Source and licence
 
