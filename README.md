@@ -5,7 +5,7 @@ Updated annually when WHO publishes the year's surveillance summary (see Upkeep)
 ## What stands out
 
 - **From 890,000 to 10.** Reported cases peaked at about 890,000 in 1989, when Nigeria alone reported 640,000. They fell below 1,000 in 2012 and have stayed between 10 and 54 a year since 2015.
-- **Three countries reported human cases in 2025.** Chad and Ethiopia each reported 4 and South Sudan 2 (provisional). In 1989, 15 countries reported cases. WHO still counts five countries as endemic (Angola, Chad, Ethiopia, Mali and South Sudan), partly because of infections in animals.
+- **Three countries reported human cases in 2025.** Chad and Ethiopia each reported 4 and South Sudan 2 (provisional). In 1989, 15 countries reported cases. WHO counts six countries as endemic (Angola, Cameroon, Chad, Ethiopia, Mali and South Sudan), partly because of infections in animals. It added Cameroon in 2025.
 
 ## Data
 
